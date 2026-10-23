@@ -19,6 +19,7 @@ import * as AutoCleanup from './lib/auto-cleanup.js';
 import * as WorkspacesViewPatch from './lib/workspaces-view-patch.js';
 import * as WindowRules from './lib/window-rules.js';
 import * as PipPin from './lib/pip-pin.js';
+import * as SteamRepaint from './lib/steam-repaint.js';
 import * as PreviewIcons from './lib/preview-icons.js';
 import * as Autostart from './lib/autostart.js';
 import { FocusService } from './lib/focus-service.js';
@@ -116,6 +117,7 @@ export default class WorkspaceBranchExtension extends Extension {
         // его idle-колбэк успевает выставить on-all-workspaces раньше, и
         // WindowRules видит флаг и не роутит PiP в колонку приложения.
         PipPin.install(this._settings);
+        SteamRepaint.install();
 
         // Window-routing engine читает правила прямо из window-rules.
         // Autostart раз за сессию запускает .desktop у правил с autostart=true.
@@ -214,6 +216,7 @@ export default class WorkspaceBranchExtension extends Extension {
         this._focusService = null;
 
         PipPin.uninstall();
+        SteamRepaint.uninstall();
         Autostart.uninstall();
         PreviewIcons.uninstall();   // до WindowRules — фолбэк зависит от него
         WindowRules.uninstall();
