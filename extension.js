@@ -206,7 +206,7 @@ export default class WorkspaceBranchExtension extends Extension {
         for (let idx = wm.n_workspaces - 1; idx >= t.mainRowSize; idx--) {
             const ws = wm.get_workspace_by_index(idx);
             if (!ws) continue;
-            if (ws.list_windows().length === 0)
+            if (ws.list_windows().length === 0 && !t.isPinned(idx))
                 this._ops.remove(idx);
         }
     }

@@ -156,6 +156,23 @@ test('floor keeps appendages intact', () => {
     });
 });
 
+test('isPinned: rule columns and layers hold the grid', () => {
+    const s = new FakeSettings({
+        'appendages': JSON.stringify([
+            {col:3,dir:'down'}, {col:3,dir:'down'}, {col:2,dir:'down'}, {col:2,dir:'up'}]),
+        'main-row-size': 5,
+        'window-rules': RULES_TO_COL_3,
+    });
+    withWM(9, () => {
+        const t = new Topology(s); t.load();
+        eq([0,1,2,3,4].map(i => t.isPinned(i)), [true,true,true,true,false]);
+        eq(t.isPinned(5), true);    // col 3 layer 1 — target Unity
+        eq(t.isPinned(6), false);   // col 3 layer 2 — глубже правила
+        eq(t.isPinned(7), false);   // col 2 layer 1 — стек VS Code
+        eq(t.isPinned(8), false);
+    });
+});
+
 test('no rules → no floor', () => {
     const s = new FakeSettings({
         'appendages': '[]',
