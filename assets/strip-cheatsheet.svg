@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="966" viewBox="0 0 1400 966" font-family="Inter, Cantarell, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17181c"/><stop offset="1" stop-color="#0f1013"/></linearGradient>
+<linearGradient id="key" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3d45"/><stop offset="1" stop-color="#2a2c32"/></linearGradient></defs>
+<rect width="1400" height="966" rx="28" fill="url(#bg)"/>
+<text x="64" y="86" font-size="40" font-weight="700" fill="#fff">Лента окон</text>
+<text x="330" y="86" font-size="22" fill="#7c8190">workspace-branch · beta</text>
+<rect x="1150" y="44" width="50" height="56" rx="7" fill="#2f3239"/>
+<rect x="1206" y="44" width="78" height="56" rx="7" fill="#60a5fa"/>
+<rect x="1290" y="44" width="50" height="56" rx="7" fill="#2f3239"/>
+<rect x="40" y="140" width="1320" height="78" rx="16" fill="#1c1e23"/>
+<rect x="64" y="156" width="111" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="64" y="198" width="111" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="119.5" y="188" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">Super</text>
+<text x="187" y="190" font-size="24" fill="#5c616e">+</text>
+<rect x="211" y="156" width="111" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="211" y="198" width="111" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="266.5" y="188" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">Shift</text>
+<text x="334" y="190" font-size="24" fill="#5c616e">+</text>
+<rect x="358" y="156" width="126" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="358" y="198" width="126" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="421.0" y="188" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">Колесо</text>
+<text x="620" y="176" font-size="25" font-weight="600" fill="#f1f2f4">Листать ленту</text>
+<text x="620" y="204" font-size="19" fill="#7c8190">тачпадом тоже</text>
+<rect x="40" y="232" width="1320" height="78" rx="16" fill="#1c1e23"/>
+<rect x="64" y="248" width="111" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="64" y="290" width="111" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="119.5" y="280" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">Super</text>
+<text x="187" y="282" font-size="24" fill="#5c616e">+</text>
+<rect x="211" y="248" width="64" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="211" y="290" width="64" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="243.0" y="280" font-size="30" font-weight="800" fill="#e8eaee" text-anchor="middle">,</text>
+<text x="620" y="268" font-size="25" font-weight="600" fill="#f1f2f4">Фокус на колонку слева</text>
+<text x="620" y="296" font-size="19" fill="#7c8190">лента доезжает сама</text>
+<rect x="40" y="324" width="1320" height="78" rx="16" fill="#1c1e23"/>
+<rect x="64" y="340" width="111" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="64" y="382" width="111" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="119.5" y="372" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">Super</text>
+<text x="187" y="374" font-size="24" fill="#5c616e">+</text>
+<rect x="211" y="340" width="64" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="211" y="382" width="64" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="243.0" y="372" font-size="30" font-weight="800" fill="#e8eaee" text-anchor="middle">.</text>
+<text x="620" y="372" font-size="25" font-weight="600" fill="#f1f2f4">Фокус на колонку справа</text>
+<rect x="40" y="416" width="1320" height="78" rx="16" fill="#1c1e23"/>
+<rect x="64" y="432" width="111" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="64" y="474" width="111" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="119.5" y="464" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">Super</text>
+<text x="187" y="466" font-size="24" fill="#5c616e">+</text>
+<rect x="211" y="432" width="111" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="211" y="474" width="111" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="266.5" y="464" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">Shift</text>
+<text x="334" y="466" font-size="24" fill="#5c616e">+</text>
+<rect x="358" y="432" width="64" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="358" y="474" width="64" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="390.0" y="464" font-size="30" font-weight="800" fill="#e8eaee" text-anchor="middle">,</text>
+<text x="620" y="464" font-size="25" font-weight="600" fill="#f1f2f4">Сдвинуть колонку влево</text>
+<rect x="40" y="508" width="1320" height="78" rx="16" fill="#1c1e23"/>
+<rect x="64" y="524" width="111" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="64" y="566" width="111" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="119.5" y="556" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">Super</text>
+<text x="187" y="558" font-size="24" fill="#5c616e">+</text>
+<rect x="211" y="524" width="111" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="211" y="566" width="111" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="266.5" y="556" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">Shift</text>
+<text x="334" y="558" font-size="24" fill="#5c616e">+</text>
+<rect x="358" y="524" width="64" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="358" y="566" width="64" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="390.0" y="556" font-size="30" font-weight="800" fill="#e8eaee" text-anchor="middle">.</text>
+<text x="620" y="556" font-size="25" font-weight="600" fill="#f1f2f4">Сдвинуть колонку вправо</text>
+<rect x="40" y="600" width="1320" height="78" rx="16" fill="#1c1e23"/>
+<rect x="64" y="616" width="111" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="64" y="658" width="111" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="119.5" y="648" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">Super</text>
+<text x="187" y="650" font-size="24" fill="#5c616e">+</text>
+<rect x="211" y="616" width="81" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="211" y="658" width="81" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="251.5" y="648" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">Alt</text>
+<text x="304" y="650" font-size="24" fill="#5c616e">+</text>
+<rect x="328" y="616" width="64" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="328" y="658" width="64" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="360.0" y="648" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">R</text>
+<text x="620" y="636" font-size="25" font-weight="600" fill="#f1f2f4">Ширина колонки</text>
+<text x="620" y="664" font-size="19" fill="#7c8190">1/3 → 1/2 → 2/3 → весь экран</text>
+<rect x="40" y="692" width="1320" height="78" rx="16" fill="#1c1e23"/>
+<rect x="64" y="708" width="261" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="64" y="750" width="261" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="194.5" y="740" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">Перетащить окно</text>
+<text x="620" y="728" font-size="25" font-weight="600" fill="#f1f2f4">Поменять место в ленте</text>
+<text x="620" y="756" font-size="19" fill="#7c8190">по центру окна</text>
+<rect x="40" y="784" width="1320" height="78" rx="16" fill="#1c1e23"/>
+<rect x="64" y="800" width="246" height="48" rx="10" fill="url(#key)" stroke="#4a4e58"/>
+<rect x="64" y="842" width="246" height="6" rx="3" fill="#1a1b1f" opacity=".6"/>
+<text x="187.0" y="832" font-size="22" font-weight="600" fill="#e8eaee" text-anchor="middle">Тянуть за край</text>
+<text x="620" y="820" font-size="25" font-weight="600" fill="#f1f2f4">Своя ширина</text>
+<text x="620" y="848" font-size="19" fill="#7c8190">запоминается</text>
+<text x="64" y="916" font-size="19" fill="#6b7080">Включить/выключить: Настройки workspace-branch → Behavior → Window strip (beta). Порядок и ширины сохраняются при перезапуске.</text>
+</svg>

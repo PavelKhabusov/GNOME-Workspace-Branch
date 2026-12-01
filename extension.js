@@ -22,6 +22,7 @@ import * as PipPin from './lib/pip-pin.js';
 import * as SteamRepaint from './lib/steam-repaint.js';
 import * as PreviewIcons from './lib/preview-icons.js';
 import * as Autostart from './lib/autostart.js';
+import * as ScrollStrip from './lib/scroll-strip.js';
 import { FocusService } from './lib/focus-service.js';
 
 const OUR_KEY_NAMES = [
@@ -129,6 +130,7 @@ export default class WorkspaceBranchExtension extends Extension {
         PreviewIcons.install();
 
         Autostart.install(this._settings);
+        ScrollStrip.install(this._settings);
 
         // D-Bus сервис для внешней фокусировки окон — home-kit-dash и
         // прочие скрипты дёргают gdbus, чтобы реально активировать окно
@@ -217,6 +219,7 @@ export default class WorkspaceBranchExtension extends Extension {
 
         PipPin.uninstall();
         SteamRepaint.uninstall();
+        ScrollStrip.uninstall();
         Autostart.uninstall();
         PreviewIcons.uninstall();   // до WindowRules — фолбэк зависит от него
         WindowRules.uninstall();

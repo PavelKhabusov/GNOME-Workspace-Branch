@@ -111,6 +111,48 @@
       </description>
     </key>
 
+    <key name="strip-enabled" type="b">
+      <default>false</default>
+      <summary>Window strip (beta).</summary>
+      <description>Windows of the strip apps stand as full-height columns on a strip wider than the screen; Super+Shift+scroll scrolls it. Order, widths and scroll survive restarts.</description>
+    </key>
+
+    <key name="strip-wm-classes" type="as">
+      <default><![CDATA[['Code', 'code', 'code-oss', 'Code - OSS']]]></default>
+      <summary>WM classes laid out on the strip.</summary>
+    </key>
+
+    <key name="strip-dev-eval" type="b">
+      <default>false</default>
+      <summary>Debug: allow org.gnome.Shell.Eval while the extension runs (unsafe mode).</summary>
+    </key>
+
+    <key name="strip-gap" type="i">
+      <default>8</default>
+      <summary>Gap between strip columns, px.</summary>
+    </key>
+
+    <key name="strip-focus-prev" type="as">
+      <default><![CDATA[['<Super>comma']]]></default>
+      <summary>Strip: focus previous column</summary>
+    </key>
+    <key name="strip-focus-next" type="as">
+      <default><![CDATA[['<Super>period']]]></default>
+      <summary>Strip: focus next column</summary>
+    </key>
+    <key name="strip-move-prev" type="as">
+      <default><![CDATA[['<Super><Shift>comma']]]></default>
+      <summary>Strip: move column left</summary>
+    </key>
+    <key name="strip-move-next" type="as">
+      <default><![CDATA[['<Super><Shift>period']]]></default>
+      <summary>Strip: move column right</summary>
+    </key>
+    <key name="strip-cycle-width" type="as">
+      <default><![CDATA[['<Super><Alt>r']]]></default>
+      <summary>Strip: cycle column width (1/3, 1/2, 2/3, full)</summary>
+    </key>
+
     <key name="gesture-override" type="b">
       <default>false</default>
       <summary>Remap 3-finger touchpad gestures.</summary>

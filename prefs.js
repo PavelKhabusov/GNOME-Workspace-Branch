@@ -119,6 +119,13 @@ export default class WorkspaceBranchPreferences extends ExtensionPreferences {
         settings.bind('pin-pip-windows', pip, 'active', Gio.SettingsBindFlags.DEFAULT);
         beh.add(pip);
 
+        const strip = new Adw.SwitchRow({
+            title: 'Window strip (beta)',
+            subtitle: 'VS Code windows stand as full-height columns on a strip wider than the screen. Super+Shift+scroll — scroll, Super+,/. — neighbour column, Super+Shift+,/. — move column, Super+Alt+R — width 1/3·1/2·2/3·full, drag a window to reorder. Order and widths survive restarts.',
+        });
+        settings.bind('strip-enabled', strip, 'active', Gio.SettingsBindFlags.DEFAULT);
+        beh.add(strip);
+
         return beh;
     }
 
