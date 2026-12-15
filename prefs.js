@@ -26,15 +26,25 @@ const KEYBIND_ROWS = [
 export default class WorkspaceBranchPreferences extends ExtensionPreferences {
     fillPreferencesWindow(window) {
         const settings = this.getSettings();
-        const page = new Adw.PreferencesPage();
+        const rules = new Adw.PreferencesPage({
+            title: 'Rules', icon_name: 'view-grid-symbolic',
+        });
+        rules.add(this._buildRulesGroup(window, settings));
+        rules.add(this._buildLayoutPreview(settings));
+        window.add(rules);
 
-        page.add(this._buildKeybindings(settings));
-        page.add(this._buildBehavior(settings));
-        page.add(this._buildIndicator(settings));
-        page.add(this._buildRulesGroup(window, settings));
-        page.add(this._buildLayoutPreview(settings));
+        const general = new Adw.PreferencesPage({
+            title: 'General', icon_name: 'preferences-system-symbolic',
+        });
+        general.add(this._buildBehavior(settings));
+        general.add(this._buildIndicator(settings));
+        window.add(general);
 
-        window.add(page);
+        const keys = new Adw.PreferencesPage({
+            title: 'Keybindings', icon_name: 'preferences-desktop-keyboard-shortcuts-symbolic',
+        });
+        keys.add(this._buildKeybindings(settings));
+        window.add(keys);
     }
 
     // ─── helpers ───────────────────────────────────────────────────────
