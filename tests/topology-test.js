@@ -165,11 +165,19 @@ test('isPinned: rule columns and layers hold the grid', () => {
     });
     withWM(9, () => {
         const t = new Topology(s); t.load();
+        // Окна в col 4 (main) и col 3 layer 2 — всё правило-резервное до них держится.
+        let occupied = new Set([4, 6]);
+        t._occupied = i => occupied.has(i);
         eq([0,1,2,3,4].map(i => t.isPinned(i)), [true,true,true,true,false]);
-        eq(t.isPinned(5), true);    // col 3 layer 1 — target Unity
+        eq(t.isPinned(5), true);    // col 3 layer 1 — target Unity, дальше есть окно
         eq(t.isPinned(6), false);   // col 3 layer 2 — глубже правила
         eq(t.isPinned(7), false);   // col 2 layer 1 — стек VS Code
         eq(t.isPinned(8), false);
+
+        // Дальше окон нет — крайние резервные не держим.
+        occupied = new Set([1]);
+        eq([0,1,2,3].map(i => t.isPinned(i)), [true,false,false,false]);
+        eq(t.isPinned(5), false);
     });
 });
 
