@@ -187,6 +187,7 @@ export default class WorkspaceBranchPreferences extends ExtensionPreferences {
         if (m.title)      parts.push(`title~ ${m.title}`);
         if (m.pid_comm)   parts.push(`proc: ${m.pid_comm}`);
         if (rule?.stack)  parts.push('stack ↓');
+        if (rule?.place)  parts.push(`pos ${rule.place.x}/${rule.place.y} %`);
         const title = parts.length ? parts.join('  ·  ') : '(empty match)';
 
         const layer = typeof t.layer === 'number' ? t.layer : 0;
@@ -570,6 +571,27 @@ export default class WorkspaceBranchPreferences extends ExtensionPreferences {
 
         content.append(targetGroup);
 
+        const placeGroup = new Adw.PreferencesGroup({ title: 'Window position' });
+        const placeRow = new Adw.SwitchRow({
+            title: 'Place window on open',
+            subtitle: '0 % — left / top edge · 50 % — centered · 100 % — right / bottom edge',
+            active: !!existing?.place,
+        });
+        placeGroup.add(placeRow);
+        const placeSpin = (title, value) => new Adw.SpinRow({
+            title,
+            adjustment: new Gtk.Adjustment({
+                lower: 0, upper: 100, step_increment: 1, page_increment: 10, value,
+            }),
+        });
+        const placeX = placeSpin('Horizontal, %', existing?.place?.x ?? 50);
+        const placeY = placeSpin('Vertical, %', existing?.place?.y ?? 50);
+        for (const r of [placeX, placeY]) {
+            placeGroup.add(r);
+            placeRow.bind_property('active', r, 'sensitive', GObject.BindingFlags.SYNC_CREATE);
+        }
+        content.append(placeGroup);
+
         dialog.set_extra_child(content);
 
         dialog.connect('response', (_d, response) => {
@@ -581,14 +603,21 @@ export default class WorkspaceBranchPreferences extends ExtensionPreferences {
             const ti = titleRe.text.trim();   if (ti) match.title = ti;
             const pc = procName.text.trim();  if (pc) match.pid_comm = pc;
 
+            // Поля, которых нет в диалоге (autostart, maximize, icon, name),
+            // переносим как есть.
             const rule = {
+                ...existing,
                 match,
                 target: {
+                    ...existing?.target,
                     col: colRow.value,
                     layer: layerRow.value,
                 },
             };
             if (stackRow.active) rule.stack = true;
+            else delete rule.stack;
+            if (placeRow.active) rule.place = { x: placeX.value, y: placeY.value };
+            else delete rule.place;
             onDone(rule);
         });
 
